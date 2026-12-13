@@ -4899,4 +4899,704 @@
     shapeIndex: 4
     mamlText: "# Database query definitions\n{\n  name: \"user-reports\"\n  version: 9\n\n  queries: {\n    # Find all active users\n    find_active: \"\"\"\nSELECT u.id, u.name, u.email\nFROM users u\nWHERE u.active = true\n  AND u.created_at > '2024-01-01'\nORDER BY u.name\n\"\"\"\n\n    # Monthly aggregation\n    monthly_stats: \"\"\"\nSELECT\n  DATE_TRUNC('month', created_at) AS month,\n  COUNT(*) AS total,\n  SUM(amount) AS revenue\nFROM orders\nGROUP BY month\nORDER BY month DESC\n\"\"\"\n  }\n}"
   }
+  {
+    num: "18701"
+    title: "Cron Schedule"
+    description: "Task scheduler timing configuration."
+    shapeIndex: 0
+    mamlText: "{\n  timezone: \"America/New_York\"\n  backup: \"0 2 * * *\" # daily at 2am\n  cleanup: \"0 */6 * * *\" # every 6 hours\n  report: \"0 9 * * 1\" # Monday 9am\n  healthcheck: \"*/5 * * * *\" # every 5 min\n\n  rotate_logs: \"0 0 1 * *\" # first of month\n  sync: \"30 * * * *\" # every hour at :30\n}"
+  }
+  {
+    num: "18702"
+    title: "Package Config"
+    description: "A package manager configuration file."
+    shapeIndex: 0
+    mamlText: "{\n  name: \"folklore-inferior\"\n  version: \"8.8.5\"\n  description: \"Terreo viriliter adsum sumptus alii tredecim totidem beatus.\"\n  license: \"GPL-3.0\"\n\n  author: \"Ian Hirthe\"\n  homepage: \"https://wrong-loyalty.net\"\n  repository: \"https://github.com/Lowell.Buckridge/folklore-inferior\"\n\n  private: false\n  type: \"module\"\n}"
+  }
+  {
+    num: "18703"
+    title: "S3 Config"
+    description: "Object storage bucket configuration."
+    shapeIndex: 0
+    mamlText: "{\n  bucket: \"costume-logs\"\n  region: \"us-east-1\"\n  endpoint: \"https://s3.eu-west-1.amazonaws.com\"\n\n  access_key: \"K4J9OO0HTUWKVP7FT6P9\"\n  secret_key: \"KA6Xvp00ecRkl3CkZaDQ9egphiZml8Oa4hTwpSBT\"\n\n  public: false\n  versioning: true\n  max_upload_size: \"174mb\"\n}"
+  }
+  {
+    num: "18704"
+    title: "Package Config"
+    description: "A package manager configuration file."
+    shapeIndex: 0
+    mamlText: "{\n  name: \"travel-rusty\"\n  version: \"1.15.3\"\n  description: \"Derelinquo sed admoneo.\"\n  license: \"ISC\"\n\n  author: \"Bertha Rippin\"\n  homepage: \"https://serpentine-tuber.biz\"\n  repository: \"https://github.com/Kailey.Metz97/travel-rusty\"\n\n  private: false\n  type: \"module\"\n}"
+  }
+  {
+    num: "18705"
+    title: "Feature Flags"
+    description: "Application feature toggle configuration."
+    shapeIndex: 0
+    mamlText: "{\n  enable_dark_mode: true\n  enable_notifications: false\n  enable_analytics: true # requires consent\n  enable_beta_features: false\n\n  maintenance_mode: false\n  max_upload_mb: 72\n  session_timeout: 4417 # seconds\n}"
+  }
+  {
+    num: "18706"
+    title: "App Settings"
+    description: "Application environment configuration."
+    shapeIndex: 0
+    mamlText: "{\n  app_name: \"Gleichner - Stokes\"\n  environment: \"production\"\n  debug: false\n  port: 6806\n\n  # Logging\n  log_level: \"debug\"\n  log_format: \"json\"\n  api_version: \"v5\"\n  max_request_size: \"4mb\"\n}"
+  }
+  {
+    num: "18707"
+    title: "Build Config"
+    description: "Build tool configuration."
+    shapeIndex: 0
+    mamlText: "{\n  entry: \"lib/index.mjs\"\n  outdir: \"build\"\n  format: \"cjs\"\n  target: \"es2022\"\n\n  minify: false\n  sourcemap: true\n  bundle: true\n  splitting: true\n}"
+  }
+  {
+    num: "18708"
+    title: "Build Config"
+    description: "Build tool configuration."
+    shapeIndex: 0
+    mamlText: "{\n  entry: \"src/index.ts\"\n  outdir: \"build\"\n  format: \"esm\"\n  target: \"es2022\"\n\n  minify: false\n  sourcemap: true\n  bundle: true\n  splitting: false\n}"
+  }
+  {
+    num: "18709"
+    title: "App Settings"
+    description: "Application environment configuration."
+    shapeIndex: 0
+    mamlText: "{\n  app_name: \"Zieme-Willms - Kozey\"\n  environment: \"test\"\n  debug: true\n  port: 6762\n\n  # Logging\n  log_level: \"error\"\n  log_format: \"json\"\n  api_version: \"v1\"\n  max_request_size: \"62mb\"\n}"
+  }
+  {
+    num: "18710"
+    title: "Locale Config"
+    description: "Regional and locale settings."
+    shapeIndex: 0
+    mamlText: "{\n  language: \"es\"\n  country: \"LT\"\n  timezone: \"Africa/Tunis\"\n  currency: \"PEN\"\n\n  date_format: \"DD/MM/YYYY\"\n  time_format: \"12h\"\n  first_day_of_week: \"sunday\"\n  decimal_separator: \",\"\n}"
+  }
+  {
+    num: "18711"
+    title: "Proxy Config"
+    description: "Reverse proxy settings."
+    shapeIndex: 0
+    mamlText: "{\n  listen: 8443\n  server_name: \"bitter-jogging.net\"\n  upstream: \"http://localhost:8474\"\n\n  # TLS settings\n  ssl: true\n  http2: true\n\n  gzip: true\n  gzip_min_length: 256\n  client_max_body: \"30mb\"\n}"
+  }
+  {
+    num: "18712"
+    title: "Build Config"
+    description: "Build tool configuration."
+    shapeIndex: 0
+    mamlText: "{\n  entry: \"src/main.js\"\n  outdir: \"build\"\n  format: \"iife\"\n  target: \"esnext\"\n\n  minify: true\n  sourcemap: true\n  bundle: true\n  splitting: true\n}"
+  }
+  {
+    num: "18713"
+    title: "Database Config"
+    description: "Database connection settings."
+    shapeIndex: 0
+    mamlText: "{\n  host: \"perky-hyphenation.org\" # database server\n  port: 5432\n  database: \"birth_prod\"\n  username: \"fabian.wehner86\"\n  password: \"DN3p7mvr1ZKD3tA\"\n\n  # Security settings\n  ssl: true\n  pool_size: 47\n  timeout: 6071 # milliseconds\n}"
+  }
+  {
+    num: "18714"
+    title: "Cron Schedule"
+    description: "Task scheduler timing configuration."
+    shapeIndex: 0
+    mamlText: "{\n  timezone: \"Asia/Tokyo\"\n  backup: \"0 2 * * *\" # daily at 2am\n  cleanup: \"0 */6 * * *\" # every 6 hours\n  report: \"0 9 * * 1\" # Monday 9am\n  healthcheck: \"*/5 * * * *\" # every 5 min\n\n  rotate_logs: \"0 0 1 * *\" # first of month\n  sync: \"30 * * * *\" # every hour at :30\n}"
+  }
+  {
+    num: "18715"
+    title: "Locale Config"
+    description: "Regional and locale settings."
+    shapeIndex: 0
+    mamlText: "{\n  language: \"pt\"\n  country: \"GB\"\n  timezone: \"Pacific/Niue\"\n  currency: \"NIO\"\n\n  date_format: \"DD/MM/YYYY\"\n  time_format: \"24h\"\n  first_day_of_week: \"monday\"\n  decimal_separator: \",\"\n}"
+  }
+  {
+    num: "18716"
+    title: "Database Config"
+    description: "Database connection settings."
+    shapeIndex: 0
+    mamlText: "{\n  host: \"impractical-bracelet.org\" # database server\n  port: 6379\n  database: \"poppy_staging\"\n  username: \"kari80\"\n  password: \"2Kck0AaoFbBwUY_\"\n\n  # Security settings\n  ssl: true\n  pool_size: 46\n  timeout: 12724 # milliseconds\n}"
+  }
+  {
+    num: "18717"
+    title: "Cron Schedule"
+    description: "Task scheduler timing configuration."
+    shapeIndex: 0
+    mamlText: "{\n  timezone: \"Europe/Berlin\"\n  backup: \"0 2 * * *\" # daily at 2am\n  cleanup: \"0 */6 * * *\" # every 6 hours\n  report: \"0 9 * * 1\" # Monday 9am\n  healthcheck: \"*/5 * * * *\" # every 5 min\n\n  rotate_logs: \"0 0 1 * *\" # first of month\n  sync: \"30 * * * *\" # every hour at :30\n}"
+  }
+  {
+    num: "18718"
+    title: "Git Config"
+    description: "Git client configuration."
+    shapeIndex: 0
+    mamlText: "{\n  user_name: \"Eric Howell\"\n  user_email: \"Leanne.Gusikowski64@hotmail.com\"\n  default_branch: \"master\"\n  auto_crlf: false\n\n  editor: \"vim\"\n  gpg_sign: true\n  pull_rebase: true\n  push_autosetup: true\n}"
+  }
+  {
+    num: "18719"
+    title: "Logger Config"
+    description: "Structured logging configuration."
+    shapeIndex: 0
+    mamlText: "{\n  level: \"trace\"\n  format: \"json\"\n  timestamp: true\n  caller: false # include file:line\n\n  output: \"/var/log/app.log\"\n  rotation: false\n  max_size_mb: 132\n  max_age_days: 40\n  compress: true\n}"
+  }
+  {
+    num: "18720"
+    title: "DNS Config"
+    description: "DNS zone configuration."
+    shapeIndex: 0
+    mamlText: "{\n  zone: \"digital-pillow.info\"\n  ttl: 600 # seconds\n  nameservers: [\n    \"ns1.needy-cosset.name\"\n    \"ns2.classic-scorn.org\"\n  ]\n\n  soa_email: \"admin@nocturnal-bob.name\"\n  refresh: 3600\n  retry: 1800\n  expire: 1209600\n}"
+  }
+  {
+    num: "18721"
+    title: "Search Config"
+    description: "Search engine index configuration."
+    shapeIndex: 1
+    mamlText: "{\n  engine: \"meilisearch\"\n  connection: {\n    host: \"search.internal:8108\"\n    api_key: \"xVMtfeSNE8LqwUHA9BSgmthH1IajtPXr\"\n    timeout: 6555\n  }\n\n  # Index settings\n  index: {\n    name: \"mallard\"\n    primary_key: \"id\"\n    searchable: [\n      \"title\"\n      \"description\"\n      \"content\"\n    ]\n    filterable: [\n      \"category\"\n      \"status\"\n      \"date\"\n    ]\n    sortable: [\n      \"date\"\n      \"relevance\"\n    ]\n  }\n\n  synonyms: {\n    js: [\n      \"javascript\"\n      \"ecmascript\"\n    ]\n    ts: [\n      \"typescript\"\n    ]\n  }\n}"
+  }
+  {
+    num: "18722"
+    title: "K8s Deployment"
+    description: "Kubernetes deployment specification."
+    shapeIndex: 1
+    mamlText: "{\n  apiVersion: \"apps/v1\"\n  kind: \"Deployment\"\n  metadata: {\n    name: \"couch-worker\"\n    namespace: \"default\"\n    labels: {\n      app: \"reorganisation\"\n      tier: \"frontend\"\n    }\n  }\n\n  # Deployment spec\n  spec: {\n    replicas: 1\n    container: {\n      image: \"brochure:7.13.0\"\n      port: 8000\n      resources: {\n        cpu_limit: \"500m\"\n        memory_limit: \"256Mi\"\n      }\n    }\n\n    health_check: {\n      path: \"/healthz\"\n      interval: 15\n      timeout: 5\n    }\n  }\n}"
+  }
+  {
+    num: "18723"
+    title: "CI Pipeline"
+    description: "Continuous integration pipeline definition."
+    shapeIndex: 1
+    mamlText: "{\n  name: \"CI Pipeline\"\n  trigger: {\n    branches: [\n      \"main\"\n      \"develop\"\n    ]\n    paths: [\n      \"src/**\"\n      \"tests/**\"\n    ]\n  }\n\n  stages: {\n    # Code quality\n    lint: {\n      image: \"node:22\"\n      command: \"npm run lint\"\n    }\n    test: {\n      image: \"node:18\"\n      command: \"npm test\"\n      coverage: true\n    }\n    build: {\n      image: \"node:20\"\n      command: \"npm run build\"\n      artifacts: [\n        \"dist/**\"\n        \"build/**\"\n      ]\n    }\n  }\n}"
+  }
+  {
+    num: "18724"
+    title: "Theme Config"
+    description: "Design system theme configuration."
+    shapeIndex: 1
+    mamlText: "{\n  name: \"obedient Theme\"\n  # Color palette\n  colors: {\n    primary: \"#4a7c1e\"\n    secondary: \"#7cfde9\"\n    accent: \"#bf7f07\"\n    background: \"#ffffff\"\n    text: \"#e6edf3\"\n\n    error: \"#dc3545\"\n    warning: \"#ffc107\"\n    success: \"#28a745\"\n  }\n\n  # Typography\n  typography: {\n    font_family: \"system-ui, sans-serif\"\n    base_size: 18\n    line_height: 1.5\n    headings: {\n      font_family: \"Inter, sans-serif\"\n      weight: 800\n    }\n  }\n\n  spacing: {\n    unit: 8\n    scale: [\n      0\n      4\n      8\n      16\n      24\n      32\n      48\n    ]\n  }\n  border_radius: 4\n}"
+  }
+  {
+    num: "18725"
+    title: "Search Config"
+    description: "Search engine index configuration."
+    shapeIndex: 1
+    mamlText: "{\n  engine: \"meilisearch\"\n  connection: {\n    host: \"localhost:7700\"\n    api_key: \"kotFmH1HhDSvdTgqOxEnszUtf5e4jLex\"\n    timeout: 2384\n  }\n\n  # Index settings\n  index: {\n    name: \"fibre\"\n    primary_key: \"id\"\n    searchable: [\n      \"title\"\n      \"description\"\n      \"content\"\n    ]\n    filterable: [\n      \"category\"\n      \"status\"\n      \"date\"\n    ]\n    sortable: [\n      \"date\"\n      \"relevance\"\n    ]\n  }\n\n  synonyms: {\n    js: [\n      \"javascript\"\n      \"ecmascript\"\n    ]\n    ts: [\n      \"typescript\"\n    ]\n  }\n}"
+  }
+  {
+    num: "18726"
+    title: "CI Pipeline"
+    description: "Continuous integration pipeline definition."
+    shapeIndex: 1
+    mamlText: "{\n  name: \"Main Pipeline\"\n  trigger: {\n    branches: [\n      \"main\"\n      \"develop\"\n    ]\n    paths: [\n      \"src/**\"\n      \"tests/**\"\n    ]\n  }\n\n  stages: {\n    # Code quality\n    lint: {\n      image: \"node:22\"\n      command: \"npm run lint\"\n    }\n    test: {\n      image: \"node:20\"\n      command: \"npx jest\"\n      coverage: true\n    }\n    build: {\n      image: \"node:20\"\n      command: \"npm run build\"\n      artifacts: [\n        \"dist/**\"\n        \"build/**\"\n      ]\n    }\n  }\n}"
+  }
+  {
+    num: "18727"
+    title: "Auth Config"
+    description: "Authentication and authorization settings."
+    shapeIndex: 1
+    mamlText: "{\n  provider: \"jwt\"\n  # Token settings\n  jwt: {\n    secret_key: \"7XyuEuxeLgiQK0zi32SsAIABJJ7f83KS\"\n    algorithm: \"ES256\"\n    expiry: \"7d\"\n    refresh_expiry: \"90d\"\n  }\n\n  # OAuth provider\n  oauth: {\n    client_id: \"XklXi9oAUQbcjQypg6XkUxc5\"\n    authorize_url: \"https://auth.eminent-saw.biz/authorize\"\n    token_url: \"https://auth.wrong-hope.name/token\"\n    scopes: [\n      \"openid\"\n      \"profile\"\n      \"email\"\n    ]\n  }\n\n  session: {\n    store: \"database\"\n    cookie_name: \"sid\"\n    secure: true\n    http_only: true\n  }\n}"
+  }
+  {
+    num: "18728"
+    title: "Search Config"
+    description: "Search engine index configuration."
+    shapeIndex: 1
+    mamlText: "{\n  engine: \"algolia\"\n  connection: {\n    host: \"localhost:8108\"\n    api_key: \"UH7vAkkKUV9VMSnyv1en3vKyOLCJu8wC\"\n    timeout: 8161\n  }\n\n  # Index settings\n  index: {\n    name: \"folklore\"\n    primary_key: \"id\"\n    searchable: [\n      \"title\"\n      \"description\"\n      \"content\"\n    ]\n    filterable: [\n      \"category\"\n      \"status\"\n      \"date\"\n    ]\n    sortable: [\n      \"date\"\n      \"relevance\"\n    ]\n  }\n\n  synonyms: {\n    js: [\n      \"javascript\"\n      \"ecmascript\"\n    ]\n    ts: [\n      \"typescript\"\n    ]\n  }\n}"
+  }
+  {
+    num: "18729"
+    title: "Queue Config"
+    description: "Message queue and worker configuration."
+    shapeIndex: 1
+    mamlText: "{\n  broker: \"redis\"\n  connection: {\n    host: \"localhost\"\n    port: 5672\n    vhost: \"/\"\n  }\n\n  # Queue definitions\n  queues: {\n    default: {\n      concurrency: 5\n      retry: 5\n      timeout: 54083 # ms\n    }\n\n    priority: {\n      concurrency: 8\n      retry: 9\n      timeout: 7930 # ms\n    }\n  }\n\n  dead_letter: {\n    enabled: true\n    max_retries: 5\n    queue: \"dead-letter\"\n  }\n}"
+  }
+  {
+    num: "18730"
+    title: "GraphQL Schema"
+    description: "GraphQL type and resolver configuration."
+    shapeIndex: 1
+    mamlText: "{\n  schema: {\n    query: \"Query\"\n    mutation: \"Mutation\"\n  }\n\n  types: {\n    # User type\n    User: {\n      fields: {\n        id: \"ID!\"\n        name: \"String!\"\n        email: \"String!\"\n        avatar: \"String\"\n        posts: \"[Post!]!\"\n        role: \"Role!\"\n      }\n    }\n\n    # Post type\n    Post: {\n      fields: {\n        id: \"ID!\"\n        title: \"String!\"\n        body: \"String!\"\n        author: \"User!\"\n        published: \"Boolean!\"\n        created_at: \"DateTime!\"\n      }\n    }\n  }\n\n  resolvers: {\n    cache: true\n    max_depth: 7\n    max_complexity: 463\n  }\n}"
+  }
+  {
+    num: "18731"
+    title: "Backup Strategy"
+    description: "Backup schedule and retention policy."
+    shapeIndex: 1
+    mamlText: "{\n  source: {\n    type: \"postgresql\"\n    host: \"db.internal\"\n    databases: [\n      \"coordination\"\n      \"rosemary\"\n    ]\n  }\n\n  # Backup schedule\n  schedule: {\n    full: \"0 2 * * 0\" # weekly Sunday 2am\n    incremental: \"0 2 * * 1-6\" # daily except Sunday\n    snapshot: \"0 */4 * * *\" # every 4 hours\n  }\n\n  retention: {\n    daily: 8\n    weekly: 8\n    monthly: 21\n  }\n\n  destination: {\n    type: \"gcs\"\n    path: \"/mnt/backups/pharmacopoeia\"\n    encryption: true\n    compression: \"lz4\"\n  }\n}"
+  }
+  {
+    num: "18732"
+    title: "Backup Strategy"
+    description: "Backup schedule and retention policy."
+    shapeIndex: 1
+    mamlText: "{\n  source: {\n    type: \"mongodb\"\n    host: \"localhost\"\n    databases: [\n      \"rationale\"\n      \"secrecy\"\n    ]\n  }\n\n  # Backup schedule\n  schedule: {\n    full: \"0 2 * * 0\" # weekly Sunday 2am\n    incremental: \"0 2 * * 1-6\" # daily except Sunday\n    snapshot: \"0 */4 * * *\" # every 4 hours\n  }\n\n  retention: {\n    daily: 13\n    weekly: 7\n    monthly: 7\n  }\n\n  destination: {\n    type: \"local\"\n    path: \"/mnt/backups/lox\"\n    encryption: true\n    compression: \"zstd\"\n  }\n}"
+  }
+  {
+    num: "18733"
+    title: "Backup Strategy"
+    description: "Backup schedule and retention policy."
+    shapeIndex: 1
+    mamlText: "{\n  source: {\n    type: \"postgresql\"\n    host: \"db.internal\"\n    databases: [\n      \"interchange\"\n      \"entry\"\n    ]\n  }\n\n  # Backup schedule\n  schedule: {\n    full: \"0 2 * * 0\" # weekly Sunday 2am\n    incremental: \"0 2 * * 1-6\" # daily except Sunday\n    snapshot: \"0 */4 * * *\" # every 4 hours\n  }\n\n  retention: {\n    daily: 9\n    weekly: 12\n    monthly: 16\n  }\n\n  destination: {\n    type: \"sftp\"\n    path: \"s3://backups-sand\"\n    encryption: true\n    compression: \"gzip\"\n  }\n}"
+  }
+  {
+    num: "18734"
+    title: "Queue Config"
+    description: "Message queue and worker configuration."
+    shapeIndex: 1
+    mamlText: "{\n  broker: \"sqs\"\n  connection: {\n    host: \"mq.internal\"\n    port: 9092\n    vhost: \"/\"\n  }\n\n  # Queue definitions\n  queues: {\n    default: {\n      concurrency: 3\n      retry: 4\n      timeout: 31017 # ms\n    }\n\n    priority: {\n      concurrency: 13\n      retry: 4\n      timeout: 4198 # ms\n    }\n  }\n\n  dead_letter: {\n    enabled: true\n    max_retries: 8\n    queue: \"dead-letter\"\n  }\n}"
+  }
+  {
+    num: "18735"
+    title: "K8s Deployment"
+    description: "Kubernetes deployment specification."
+    shapeIndex: 1
+    mamlText: "{\n  apiVersion: \"apps/v1\"\n  kind: \"Deployment\"\n  metadata: {\n    name: \"giant-worker\"\n    namespace: \"staging\"\n    labels: {\n      app: \"wafer\"\n      tier: \"frontend\"\n    }\n  }\n\n  # Deployment spec\n  spec: {\n    replicas: 3\n    container: {\n      image: \"term:0.19.17\"\n      port: 8000\n      resources: {\n        cpu_limit: \"250m\"\n        memory_limit: \"256Mi\"\n      }\n    }\n\n    health_check: {\n      path: \"/ready\"\n      interval: 15\n      timeout: 5\n    }\n  }\n}"
+  }
+  {
+    num: "18736"
+    title: "Monitoring Config"
+    description: "Application monitoring and alerting setup."
+    shapeIndex: 1
+    mamlText: "{\n  service: \"experiences\"\n  # Prometheus metrics\n  metrics: {\n    endpoint: \"/metrics\"\n    interval: 15 # seconds\n    labels: {\n      env: \"staging\"\n      region: \"eu-west\"\n      team: \"toys\"\n    }\n  }\n\n  # Alert thresholds\n  alerts: {\n    cpu_threshold: 75\n    memory_threshold: 80\n    latency_p99_ms: 1125\n    error_rate: 0.02\n    notification: {\n      channel: \"#oncall\"\n      severity: \"critical\"\n    }\n  }\n}"
+  }
+  {
+    num: "18737"
+    title: "CI Pipeline"
+    description: "Continuous integration pipeline definition."
+    shapeIndex: 1
+    mamlText: "{\n  name: \"Main Pipeline\"\n  trigger: {\n    branches: [\n      \"main\"\n      \"develop\"\n    ]\n    paths: [\n      \"src/**\"\n      \"tests/**\"\n    ]\n  }\n\n  stages: {\n    # Code quality\n    lint: {\n      image: \"node:22\"\n      command: \"npm run lint\"\n    }\n    test: {\n      image: \"node:22\"\n      command: \"npx vitest\"\n      coverage: true\n    }\n    build: {\n      image: \"node:18\"\n      command: \"npm run build\"\n      artifacts: [\n        \"dist/**\"\n        \"build/**\"\n      ]\n    }\n  }\n}"
+  }
+  {
+    num: "18738"
+    title: "CI Pipeline"
+    description: "Continuous integration pipeline definition."
+    shapeIndex: 1
+    mamlText: "{\n  name: \"CI Pipeline\"\n  trigger: {\n    branches: [\n      \"main\"\n      \"develop\"\n    ]\n    paths: [\n      \"src/**\"\n      \"tests/**\"\n    ]\n  }\n\n  stages: {\n    # Code quality\n    lint: {\n      image: \"node:18\"\n      command: \"npx eslint .\"\n    }\n    test: {\n      image: \"node:18\"\n      command: \"npx jest\"\n      coverage: true\n    }\n    build: {\n      image: \"node:18\"\n      command: \"npm run build\"\n      artifacts: [\n        \"dist/**\"\n        \"build/**\"\n      ]\n    }\n  }\n}"
+  }
+  {
+    num: "18739"
+    title: "Monitoring Config"
+    description: "Application monitoring and alerting setup."
+    shapeIndex: 1
+    mamlText: "{\n  service: \"solutions\"\n  # Prometheus metrics\n  metrics: {\n    endpoint: \"/metrics\"\n    interval: 60 # seconds\n    labels: {\n      env: \"staging\"\n      region: \"us-east\"\n      team: \"jewelry\"\n    }\n  }\n\n  # Alert thresholds\n  alerts: {\n    cpu_threshold: 86\n    memory_threshold: 92\n    latency_p99_ms: 1184\n    error_rate: 0.05\n    notification: {\n      channel: \"#oncall\"\n      severity: \"info\"\n    }\n  }\n}"
+  }
+  {
+    num: "18740"
+    title: "Search Config"
+    description: "Search engine index configuration."
+    shapeIndex: 1
+    mamlText: "{\n  engine: \"meilisearch\"\n  connection: {\n    host: \"localhost:9200\"\n    api_key: \"wsM7zT6wMsELSH1t2CC3xtTe73uamTTW\"\n    timeout: 7496\n  }\n\n  # Index settings\n  index: {\n    name: \"zen\"\n    primary_key: \"id\"\n    searchable: [\n      \"title\"\n      \"description\"\n      \"content\"\n    ]\n    filterable: [\n      \"category\"\n      \"status\"\n      \"date\"\n    ]\n    sortable: [\n      \"date\"\n      \"relevance\"\n    ]\n  }\n\n  synonyms: {\n    js: [\n      \"javascript\"\n      \"ecmascript\"\n    ]\n    ts: [\n      \"typescript\"\n    ]\n  }\n}"
+  }
+  {
+    num: "18741"
+    title: "API Routes"
+    description: "REST API route definitions."
+    shapeIndex: 2
+    mamlText: "{\n  base_url: \"/api/v3\"\n  routes: [\n    {\n      method: \"PATCH\"\n      path: \"/comments/:id\"\n      handler: \"listOrders\"\n      auth: true\n    }\n\n    {\n      method: \"PUT\"\n      path: \"/comments/:id\"\n      handler: \"listOrders\"\n      auth: true\n    }\n\n    {\n      method: \"DELETE\"\n      path: \"/posts/:id\"\n      handler: \"createProducts\"\n      auth: true\n    }\n\n    {\n      method: \"POST\"\n      path: \"/orders\"\n      handler: \"deleteOrders\"\n      auth: true\n    }\n\n    {\n      method: \"PATCH\"\n      path: \"/posts/:id\"\n      handler: \"listOrders\"\n      auth: false\n    }\n  ]\n}"
+  }
+  {
+    num: "18742"
+    title: "Environment Vars"
+    description: "Environment variable definitions."
+    shapeIndex: 2
+    mamlText: "{\n  app: \"cap\"\n  variables: [\n    {\n      name: \"AWS_ACCESS_KEY\"\n      required: false\n      secret: true\n      default: null\n    }\n\n    {\n      name: \"AWS_ACCESS_KEY\"\n      required: false\n      secret: false\n      default: \"terror\"\n    }\n\n    {\n      name: \"JWT_SECRET\"\n      required: false\n      secret: true\n      default: \"sint\"\n    }\n\n    {\n      name: \"AWS_ACCESS_KEY\"\n      required: true\n      secret: false\n      default: \"adduco\"\n    }\n\n    {\n      name: \"SENTRY_DSN\"\n      required: true\n      secret: true\n      default: \"atrox\"\n    }\n\n    {\n      name: \"SECRET_KEY\"\n      required: true\n      secret: false\n      default: null\n    }\n  ]\n}"
+  }
+  {
+    num: "18743"
+    title: "Keyboard Shortcuts"
+    description: "Editor keyboard shortcut bindings."
+    shapeIndex: 2
+    mamlText: "{\n  editor: \"vscode\"\n  shortcuts: [\n    {\n      key: \"Ctrl+B\"\n      action: \"format\"\n      when: \"debug\"\n    }\n\n    {\n      key: \"Cmd+Shift+L\"\n      action: \"find_references\"\n      when: \"terminal\"\n    }\n\n    {\n      key: \"Ctrl+Shift+P\"\n      action: \"command_palette\"\n      when: \"editor\"\n    }\n\n    {\n      key: \"Ctrl+S\"\n      action: \"search_project\"\n      when: \"editor\"\n    }\n\n    {\n      key: \"Cmd+K\"\n      action: \"command_palette\"\n      when: \"global\"\n    }\n\n    {\n      key: \"Ctrl+D\"\n      action: \"save\"\n      when: \"terminal\"\n    }\n\n    {\n      key: \"Alt+Up\"\n      action: \"toggle_terminal\"\n      when: \"debug\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18744"
+    title: "Daily Agenda"
+    description: "A day schedule with timed events."
+    shapeIndex: 2
+    mamlText: "{\n  date: \"2026-12-26\"\n  events: [\n    {\n      time: \"18:45\"\n      title: \"Molestiae sufficio adhuc coepi advenio.\"\n      duration: \"1h\"\n      location: \"Lobby\"\n    }\n\n    {\n      time: \"10:15\"\n      title: \"Suadeo vinco adeo credo incidunt.\"\n      duration: \"1h\"\n      location: \"Virtual\"\n    }\n\n    {\n      time: \"17:00\"\n      title: \"Aqua teneo truculenter curso.\"\n      duration: \"2h\"\n      location: \"Main Hall\"\n    }\n\n    {\n      time: \"16:45\"\n      title: \"Ante valens tabesco.\"\n      duration: \"30m\"\n      location: \"Room Z7\"\n    }\n\n    {\n      time: \"14:45\"\n      title: \"Admitto crapula tripudio vita.\"\n      duration: \"30m\"\n      location: \"Main Hall\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18745"
+    title: "API Routes"
+    description: "REST API route definitions."
+    shapeIndex: 2
+    mamlText: "{\n  base_url: \"/api/v2\"\n  routes: [\n    {\n      method: \"PATCH\"\n      path: \"/orders/:id\"\n      handler: \"getOrders\"\n      auth: true\n    }\n\n    {\n      method: \"DELETE\"\n      path: \"/products/:id\"\n      handler: \"listUsers\"\n      auth: true\n    }\n\n    {\n      method: \"DELETE\"\n      path: \"/orders/:id\"\n      handler: \"getUsers\"\n      auth: true\n    }\n\n    {\n      method: \"POST\"\n      path: \"/users/:id\"\n      handler: \"updateUsers\"\n      auth: true\n    }\n\n    {\n      method: \"PATCH\"\n      path: \"/comments/:id\"\n      handler: \"getOrders\"\n      auth: false\n    }\n\n    {\n      method: \"PUT\"\n      path: \"/posts/:id\"\n      handler: \"getOrders\"\n      auth: false\n    }\n\n    {\n      method: \"GET\"\n      path: \"/posts/:id\"\n      handler: \"createOrders\"\n      auth: true\n    }\n  ]\n}"
+  }
+  {
+    num: "18746"
+    title: "Environment Vars"
+    description: "Environment variable definitions."
+    shapeIndex: 2
+    mamlText: "{\n  app: \"affiliate\"\n  variables: [\n    {\n      name: \"SMTP_PASSWORD\"\n      required: true\n      secret: false\n      default: \"conforto\"\n    }\n\n    {\n      name: \"AWS_ACCESS_KEY\"\n      required: false\n      secret: false\n      default: null\n    }\n\n    {\n      name: \"API_KEY\"\n      required: true\n      secret: false\n      default: null\n    }\n\n    {\n      name: \"API_KEY\"\n      required: true\n      secret: true\n      default: null\n    }\n  ]\n}"
+  }
+  {
+    num: "18747"
+    title: "Daily Agenda"
+    description: "A day schedule with timed events."
+    shapeIndex: 2
+    mamlText: "{\n  date: \"2026-12-14\"\n  events: [\n    {\n      time: \"17:15\"\n      title: \"Vitiosus angustus supra adhaero atque arbustum.\"\n      duration: \"30m\"\n      location: \"Lobby\"\n    }\n\n    {\n      time: \"16:00\"\n      title: \"Iusto desipio triumphus.\"\n      duration: \"45m\"\n      location: \"Room L8\"\n    }\n\n    {\n      time: \"16:15\"\n      title: \"Una clementia dapifer celo virtus velum.\"\n      duration: \"1h\"\n      location: \"Virtual\"\n    }\n\n    {\n      time: \"11:30\"\n      title: \"Viduo canis ademptio.\"\n      duration: \"45m\"\n      location: \"Virtual\"\n    }\n\n    {\n      time: \"09:45\"\n      title: \"Fuga audacia saepe caecus rem carpo.\"\n      duration: \"45m\"\n      location: \"Feest Inc HQ\"\n    }\n\n    {\n      time: \"18:30\"\n      title: \"Alveus demum complectus.\"\n      duration: \"2h\"\n      location: \"Main Hall\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18748"
+    title: "User Directory"
+    description: "A list of user accounts with roles."
+    shapeIndex: 2
+    mamlText: "{\n  users: [\n    {\n      id: 1\n      name: \"Eugene Flatley II\"\n      email: \"Richard36@gmail.com\"\n      role: \"viewer\"\n      active: false\n    }\n\n    {\n      id: 2\n      name: \"Steven Torphy\"\n      email: \"Kip.Huel@gmail.com\"\n      role: \"moderator\"\n      active: true\n    }\n\n    {\n      id: 3\n      name: \"Jodi Pouros\"\n      email: \"Matt_Wolf@yahoo.com\"\n      role: \"viewer\"\n      active: true\n    }\n  ]\n}"
+  }
+  {
+    num: "18749"
+    title: "Font Stack"
+    description: "Typography font family definitions."
+    shapeIndex: 2
+    mamlText: "{\n  fonts: [\n    {\n      family: \"IBM Plex Sans\"\n      category: \"display\"\n      weights: [\n        100\n        200\n        300\n        700\n      ]\n      variable: false\n    }\n\n    {\n      family: \"Source Sans Pro\"\n      category: \"monospace\"\n      weights: [\n        500\n        600\n        700\n      ]\n      variable: false\n    }\n\n    {\n      family: \"Noto Sans\"\n      category: \"serif\"\n      weights: [\n        100\n        300\n        400\n        500\n        600\n      ]\n      variable: false\n    }\n  ]\n}"
+  }
+  {
+    num: "18750"
+    title: "Environment Vars"
+    description: "Environment variable definitions."
+    shapeIndex: 2
+    mamlText: "{\n  app: \"hundred\"\n  variables: [\n    {\n      name: \"SECRET_KEY\"\n      required: true\n      secret: false\n      default: null\n    }\n\n    {\n      name: \"JWT_SECRET\"\n      required: true\n      secret: true\n      default: null\n    }\n\n    {\n      name: \"AWS_ACCESS_KEY\"\n      required: true\n      secret: true\n      default: null\n    }\n\n    {\n      name: \"SMTP_PASSWORD\"\n      required: false\n      secret: false\n      default: \"totidem\"\n    }\n\n    {\n      name: \"AWS_ACCESS_KEY\"\n      required: false\n      secret: false\n      default: \"catena\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18751"
+    title: "Sprint Board"
+    description: "Agile sprint task board."
+    shapeIndex: 2
+    mamlText: "{\n  sprint: \"Sprint 10\"\n  tasks: [\n    {\n      id: \"104E2K\"\n      title: \"overriding the hard drive won't do anything, we need to input the neural USB panel!\"\n      assignee: \"Dr. Ezekiel Von DDS\"\n      priority: \"high\"\n      status: \"todo\"\n      points: 3\n    }\n\n    {\n      id: \"ZWGXMW\"\n      title: \"compressing the application won't do anything, we need to generate the digital COM driver!\"\n      assignee: \"Cheyenne Howell\"\n      priority: \"high\"\n      status: \"in_progress\"\n      points: 13\n    }\n\n    {\n      id: \"VVIBL8\"\n      title: \"You can't program the capacitor without backing up the 1080p RSS program!\"\n      assignee: \"Uriel Tillman\"\n      priority: \"low\"\n      status: \"done\"\n      points: 3\n    }\n\n    {\n      id: \"D5LRK9\"\n      title: \"You can't parse the hard drive without generating the auxiliary HTTP card!\"\n      assignee: \"Davonte Fadel\"\n      priority: \"high\"\n      status: \"review\"\n      points: 2\n    }\n\n    {\n      id: \"XOGSZP\"\n      title: \"If we hack the monitor, we can get to the API microchip through the neural COM driver!\"\n      assignee: \"Anthony Goyette Jr.\"\n      priority: \"critical\"\n      status: \"todo\"\n      points: 8\n    }\n  ]\n}"
+  }
+  {
+    num: "18752"
+    title: "DNS Records"
+    description: "DNS zone record entries."
+    shapeIndex: 2
+    mamlText: "{\n  zone: \"ordinary-cuckoo.org\"\n  records: [\n    {\n      type: \"AAAA\"\n      name: \"cdn\"\n      value: \"v=spf1 include:_spf.cool-synergy.info ~all\"\n      ttl: 300\n    }\n\n    {\n      type: \"CNAME\"\n      name: \"mail\"\n      value: \"mediocre-vision.info\"\n      ttl: 3600\n    }\n\n    {\n      type: \"A\"\n      name: \"*\"\n      value: \"63.154.233.65\"\n      ttl: 86400\n    }\n\n    {\n      type: \"MX\"\n      name: \"*\"\n      value: \"v=spf1 include:_spf.curly-masterpiece.biz ~all\"\n      ttl: 86400\n    }\n\n    {\n      type: \"A\"\n      name: \"*\"\n      value: \"v=spf1 include:_spf.antique-disposer.name ~all\"\n      ttl: 300\n    }\n\n    {\n      type: \"NS\"\n      name: \"@\"\n      value: \"5.159.111.184\"\n      ttl: 86400\n    }\n  ]\n}"
+  }
+  {
+    num: "18753"
+    title: "DNS Records"
+    description: "DNS zone record entries."
+    shapeIndex: 2
+    mamlText: "{\n  zone: \"valuable-cannon.com\"\n  records: [\n    {\n      type: \"NS\"\n      name: \"*\"\n      value: \"wiggly-solution.com\"\n      ttl: 300\n    }\n\n    {\n      type: \"NS\"\n      name: \"mail\"\n      value: \"v=spf1 include:_spf.mysterious-alert.org ~all\"\n      ttl: 86400\n    }\n\n    {\n      type: \"A\"\n      name: \"www\"\n      value: \"colorless-shadowbox.org\"\n      ttl: 300\n    }\n\n    {\n      type: \"AAAA\"\n      name: \"*\"\n      value: \"v=spf1 include:_spf.clear-cleaner.org ~all\"\n      ttl: 86400\n    }\n\n    {\n      type: \"NS\"\n      name: \"www\"\n      value: \"humiliating-cd.net\"\n      ttl: 3600\n    }\n\n    {\n      type: \"A\"\n      name: \"@\"\n      value: \"sorrowful-possession.info\"\n      ttl: 86400\n    }\n\n    {\n      type: \"TXT\"\n      name: \"www\"\n      value: \"v=spf1 include:_spf.wicked-characterization.net ~all\"\n      ttl: 86400\n    }\n  ]\n}"
+  }
+  {
+    num: "18754"
+    title: "Daily Agenda"
+    description: "A day schedule with timed events."
+    shapeIndex: 2
+    mamlText: "{\n  date: \"2026-12-20\"\n  events: [\n    {\n      time: \"09:45\"\n      title: \"Depereo neque conspergo contra.\"\n      duration: \"1h\"\n      location: \"Room F7\"\n    }\n\n    {\n      time: \"15:15\"\n      title: \"Infit cribro dolore cubitum argentum confero.\"\n      duration: \"30m\"\n      location: \"Lobby\"\n    }\n\n    {\n      time: \"08:30\"\n      title: \"Considero dens arca quod vindico victoria.\"\n      duration: \"45m\"\n      location: \"Pagac-Collier, Kerluke and Wolff HQ\"\n    }\n\n    {\n      time: \"17:00\"\n      title: \"Adeo deficio comes vespillo tandem.\"\n      duration: \"30m\"\n      location: \"Nikolaus, Fadel and Heathcote HQ\"\n    }\n\n    {\n      time: \"15:30\"\n      title: \"Casso degusto advoco agnosco cura sodalitas.\"\n      duration: \"15m\"\n      location: \"Harris, Zulauf and Dach HQ\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18755"
+    title: "Environment Vars"
+    description: "Environment variable definitions."
+    shapeIndex: 2
+    mamlText: "{\n  app: \"dependency\"\n  variables: [\n    {\n      name: \"SMTP_PASSWORD\"\n      required: false\n      secret: false\n      default: null\n    }\n\n    {\n      name: \"API_KEY\"\n      required: false\n      secret: true\n      default: \"sursum\"\n    }\n\n    {\n      name: \"DATABASE_URL\"\n      required: false\n      secret: false\n      default: null\n    }\n\n    {\n      name: \"JWT_SECRET\"\n      required: false\n      secret: true\n      default: \"acer\"\n    }\n\n    {\n      name: \"STRIPE_KEY\"\n      required: true\n      secret: false\n      default: null\n    }\n\n    {\n      name: \"SMTP_PASSWORD\"\n      required: true\n      secret: true\n      default: null\n    }\n  ]\n}"
+  }
+  {
+    num: "18756"
+    title: "Product Catalog"
+    description: "E-commerce product listings."
+    shapeIndex: 2
+    mamlText: "{\n  products: [\n    {\n      sku: \"NFYKB3OV\"\n      name: \"Bespoke Steel Chips\"\n      price: 389.29\n      category: \"Sports\"\n      in_stock: false\n      rating: 3.8\n    }\n\n    {\n      sku: \"AZVDU8FC\"\n      name: \"Intelligent Concrete Table\"\n      price: 121.95\n      category: \"Baby\"\n      in_stock: false\n      rating: 3.6\n    }\n\n    {\n      sku: \"CKUKMZHY\"\n      name: \"Modern Ceramic Tuna\"\n      price: 251.49\n      category: \"Computers\"\n      in_stock: false\n      rating: 4.6\n    }\n\n    {\n      sku: \"0QUUEEBX\"\n      name: \"Small Bamboo Fish\"\n      price: 428.42\n      category: \"Shoes\"\n      in_stock: false\n      rating: 4.8\n    }\n\n    {\n      sku: \"7UTG86XB\"\n      name: \"Practical Gold Computer\"\n      price: 217.15\n      category: \"Computers\"\n      in_stock: false\n      rating: 3.3\n    }\n  ]\n}"
+  }
+  {
+    num: "18757"
+    title: "Daily Agenda"
+    description: "A day schedule with timed events."
+    shapeIndex: 2
+    mamlText: "{\n  date: \"2026-12-25\"\n  events: [\n    {\n      time: \"14:00\"\n      title: \"Umquam balbus volva adulescens vitium.\"\n      duration: \"2h\"\n      location: \"Room D9\"\n    }\n\n    {\n      time: \"19:30\"\n      title: \"Accusator adimpleo cenaculum terra derideo cicuta.\"\n      duration: \"1h30m\"\n      location: \"Lobby\"\n    }\n\n    {\n      time: \"10:45\"\n      title: \"Alter depromo cunabula balbus.\"\n      duration: \"15m\"\n      location: \"Lobby\"\n    }\n\n    {\n      time: \"10:15\"\n      title: \"Considero suadeo vinitor contego speciosus.\"\n      duration: \"1h\"\n      location: \"Bogisich, Towne and Hansen HQ\"\n    }\n\n    {\n      time: \"16:15\"\n      title: \"Capillus nostrum delectatio curso somniculosus rerum.\"\n      duration: \"15m\"\n      location: \"Wyman, Zemlak and Bechtelar HQ\"\n    }\n\n    {\n      time: \"11:45\"\n      title: \"Vix creptio quidem carcer ullus studio.\"\n      duration: \"1h\"\n      location: \"Room O5\"\n    }\n\n    {\n      time: \"13:15\"\n      title: \"Sordeo acsi thorax tempora.\"\n      duration: \"45m\"\n      location: \"Room M5\"\n    }\n\n    {\n      time: \"18:15\"\n      title: \"Quam cras demitto texo.\"\n      duration: \"15m\"\n      location: \"Main Hall\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18758"
+    title: "Environment Vars"
+    description: "Environment variable definitions."
+    shapeIndex: 2
+    mamlText: "{\n  app: \"legend\"\n  variables: [\n    {\n      name: \"SECRET_KEY\"\n      required: false\n      secret: true\n      default: null\n    }\n\n    {\n      name: \"DATABASE_URL\"\n      required: true\n      secret: false\n      default: null\n    }\n\n    {\n      name: \"REDIS_URL\"\n      required: false\n      secret: true\n      default: \"ocer\"\n    }\n\n    {\n      name: \"STRIPE_KEY\"\n      required: true\n      secret: true\n      default: \"adimpleo\"\n    }\n\n    {\n      name: \"SENTRY_DSN\"\n      required: true\n      secret: true\n      default: \"administratio\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18759"
+    title: "Environment Vars"
+    description: "Environment variable definitions."
+    shapeIndex: 2
+    mamlText: "{\n  app: \"sanity\"\n  variables: [\n    {\n      name: \"SMTP_PASSWORD\"\n      required: true\n      secret: false\n      default: null\n    }\n\n    {\n      name: \"DATABASE_URL\"\n      required: false\n      secret: false\n      default: null\n    }\n\n    {\n      name: \"DATABASE_URL\"\n      required: true\n      secret: false\n      default: \"ver\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18760"
+    title: "User Directory"
+    description: "A list of user accounts with roles."
+    shapeIndex: 2
+    mamlText: "{\n  users: [\n    {\n      id: 1\n      name: \"Donald Harvey\"\n      email: \"Lonnie87@yahoo.com\"\n      role: \"viewer\"\n      active: true\n    }\n\n    {\n      id: 2\n      name: \"Domingo Durgan\"\n      email: \"Grant48@hotmail.com\"\n      role: \"admin\"\n      active: false\n    }\n\n    {\n      id: 3\n      name: \"Arlie Smith\"\n      email: \"Gilda.Homenick61@gmail.com\"\n      role: \"moderator\"\n      active: false\n    }\n\n    {\n      id: 4\n      name: \"Taylor Stark\"\n      email: \"Derek_Smith97@gmail.com\"\n      role: \"moderator\"\n      active: false\n    }\n\n    {\n      id: 5\n      name: \"Estelle Bednar\"\n      email: \"Salma64@yahoo.com\"\n      role: \"editor\"\n      active: false\n    }\n\n    {\n      id: 6\n      name: \"Hilda Botsford\"\n      email: \"Patrick.Brekke86@hotmail.com\"\n      role: \"viewer\"\n      active: true\n    }\n\n    {\n      id: 7\n      name: \"Marion Veum\"\n      email: \"Vernie15@hotmail.com\"\n      role: \"viewer\"\n      active: true\n    }\n  ]\n}"
+  }
+  {
+    num: "18761"
+    title: "Playlist"
+    description: "A music playlist with tracks and metadata."
+    shapeIndex: 3
+    mamlText: "{\n  name: \"Country Vibes\"\n  curator: \"Roxanne Harber\"\n  public: false\n  tracks: [\n    {\n      title: \"The Twist\"\n      artist: \"Judith Emard\"\n      album: \"solitudo ea\"\n      duration: \"5:13\"\n    }\n\n    {\n      title: \"Here Without You\"\n      artist: \"Paula Vandervort\"\n      album: \"terminatio\"\n      duration: \"4:00\"\n    }\n\n    {\n      title: \"More Than Words\"\n      artist: \"Lavinia Koelpin\"\n      album: \"tot\"\n      duration: \"5:27\"\n    }\n\n    {\n      title: \"Shake You Down\"\n      artist: \"Angelina Emmerich\"\n      album: \"demitto terra\"\n      duration: \"5:35\"\n    }\n\n    {\n      title: \"Ebony & Ivory\"\n      artist: \"Dr. Hayley Koelpin\"\n      album: \"tenus sequi\"\n      duration: \"2:17\"\n    }\n\n    {\n      title: \"Maybellene\"\n      artist: \"Keely Osinski\"\n      album: \"turba voluptatem\"\n      duration: \"4:59\"\n    }\n\n    {\n      title: \"Brown Sugar\"\n      artist: \"Esther Baumbach\"\n      album: \"deripio velum\"\n      duration: \"4:47\"\n    }\n\n    {\n      title: \"It Had to Be You\"\n      artist: \"Mr. Angelo Hilll\"\n      album: \"audax cresco\"\n      duration: \"5:25\"\n    }\n  ]\n\n  total_duration: \"51min\"\n}"
+  }
+  {
+    num: "18762"
+    title: "Travel Itinerary"
+    description: "A multi-day travel plan."
+    shapeIndex: 3
+    mamlText: "{\n  trip: \"Sigmundstead to Fort Christopher\"\n  traveler: \"Bobby Reynolds\"\n  dates: {\n    departure: \"2027-01-30\"\n    return: \"2027-02-07\"\n  }\n\n  flights: [\n    {\n      flight: \"1127\"\n      from: \"LAX\"\n      to: \"FOR\"\n      departure: \"18:45\"\n      seat: \"28C\"\n    }\n\n    {\n      flight: \"0061\"\n      from: \"MCO\"\n      to: \"PER\"\n      departure: \"16:20\"\n      seat: \"26A\"\n    }\n  ]\n\n  hotel: {\n    name: \"Rath, Hansen and Weimann Hotel\"\n    address: \"8417 Megan Estates\"\n    check_in: \"15:00\"\n    check_out: \"12:00\"\n    confirmation: \"UXQXU6F0\"\n  }\n}"
+  }
+  {
+    num: "18763"
+    title: "Dashboard Layout"
+    description: "Dashboard widget layout configuration."
+    shapeIndex: 3
+    mamlText: "{\n  title: \"Prohaska - Heaney Dashboard\"\n  refresh_interval: 300 # seconds\n  widgets: [\n    {\n      type: \"chart\"\n      title: \"Active Users\"\n      source: \"/api/metrics/traffic\"\n      chart_type: \"area\"\n      period: \"90d\"\n    }\n\n    {\n      type: \"stat\"\n      title: \"Total Users\"\n      source: \"/api/stats/revenue\"\n      format: \"number\"\n    }\n\n    {\n      type: \"table\"\n      title: \"Latest Signups\"\n      source: \"/api/recent/signups\"\n      limit: 22\n    }\n  ]\n\n  theme: \"light\"\n}"
+  }
+  {
+    num: "18764"
+    title: "Game Config"
+    description: "Video game settings and preferences."
+    shapeIndex: 3
+    mamlText: "{\n  display: {\n    resolution: \"3840x2160\"\n    fullscreen: true\n    vsync: true\n    fps_limit: 240\n  }\n\n  graphics: {\n    quality: \"ultra\"\n    shadows: \"high\"\n    anti_aliasing: \"TAA\"\n    render_distance: 28\n    ray_tracing: true\n  }\n\n  audio: {\n    master: 53\n    music: 51\n    sfx: 81\n    voice: 58\n  }\n\n  controls: {\n    sensitivity: 0.6\n    invert_y: false\n    vibration: false\n  }\n}"
+  }
+  {
+    num: "18765"
+    title: "Webhook Config"
+    description: "Outgoing webhook endpoint configuration."
+    shapeIndex: 3
+    mamlText: "{\n  name: \"hovercraft-hooks\"\n  secret: \"IPxMaMYFbnnjbFsrmTPBTVcx84ZeOdyj\"\n  endpoints: [\n    {\n      url: \"https://critical-devastation.com/webhook\"\n      events: [\n        \"create\"\n        \"update\"\n        \"delete\"\n      ]\n      active: true\n    }\n\n    {\n      url: \"https://tight-coin.net//callback\"\n      events: [\n        \"payment.success\"\n        \"payment.failed\"\n      ]\n      active: false\n    }\n  ]\n\n  retry: {\n    max_attempts: 7\n    backoff: \"exponential\"\n    interval: 49 # seconds\n  }\n  timeout: 23 # seconds\n}"
+  }
+  {
+    num: "18766"
+    title: "Blog Post"
+    description: "A blog post with metadata and content sections."
+    shapeIndex: 3
+    mamlText: "{\n  title: \"Voro subito eum ager.\"\n  slug: \"vulpes-desparatus-debeo\"\n  author: {\n    name: \"Kory Kub\"\n    avatar: \"https://avatars.githubusercontent.com/u/54832919\"\n    bio: \"drug junkie  🐡\"\n  }\n  date: \"2026-12-08\"\n  tags: [\n    \"yarmulke\"\n    \"cricket\"\n    \"ectoderm\"\n  ]\n\n  published: true\n  reading_time: \"16 min\"\n  summary: \"Virga adipiscor omnis. Pariatur sollers ventosus somnus communis soluta ambitus theca eaque auctor. Adhaero defero civitas abduco aspernatur carus ambulo cubicularis.\"\n}"
+  }
+  {
+    num: "18767"
+    title: "Game Config"
+    description: "Video game settings and preferences."
+    shapeIndex: 3
+    mamlText: "{\n  display: {\n    resolution: \"2560x1440\"\n    fullscreen: true\n    vsync: true\n    fps_limit: 120\n  }\n\n  graphics: {\n    quality: \"medium\"\n    shadows: \"medium\"\n    anti_aliasing: \"TAA\"\n    render_distance: 22\n    ray_tracing: true\n  }\n\n  audio: {\n    master: 93\n    music: 83\n    sfx: 98\n    voice: 70\n  }\n\n  controls: {\n    sensitivity: 2.7\n    invert_y: false\n    vibration: true\n  }\n}"
+  }
+  {
+    num: "18768"
+    title: "Notification Config"
+    description: "Multi-channel notification routing rules."
+    shapeIndex: 3
+    mamlText: "{\n  channels: {\n    email: {\n      enabled: true\n      provider: \"postmark\"\n      from: \"notifications@supportive-ethyl.name\"\n    }\n\n    slack: {\n      enabled: false\n      webhook_url: \"https://hooks.slack.com/services/u31vMmVexD2cToTE1D6U\"\n      default_channel: \"#alerts\"\n    }\n\n    sms: {\n      enabled: false\n      provider: \"sns\"\n    }\n  }\n\n  # Routing rules\n  rules: [\n    {\n      event: \"deploy_success\"\n      channels: [\n        \"slack\"\n        \"email\"\n      ]\n      priority: \"low\"\n    }\n\n    {\n      event: \"deploy_failure\"\n      channels: [\n        \"slack\"\n        \"email\"\n        \"sms\"\n      ]\n      priority: \"critical\"\n    }\n\n    {\n      event: \"error_spike\"\n      channels: [\n        \"slack\"\n      ]\n      priority: \"high\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18769"
+    title: "App Manifest"
+    description: "Full application manifest with metadata, dependencies, and scripts."
+    shapeIndex: 3
+    mamlText: "{\n  name: \"term-flu\"\n  version: \"5.0.9\"\n  description: \"User-friendly exuding benchmark\"\n\n  keywords: [\n    \"tarragon\"\n    \"custody\"\n    \"focused\"\n  ]\n\n  scripts: {\n    dev: \"node server.js --watch\"\n    build: \"tsc && esbuild src/index.ts --bundle --outfile=dist/index.js\"\n    test: \"vitest\"\n    lint: \"oxlint\"\n  }\n  engines: {\n    node: \">=20\"\n  }\n\n  author: {\n    name: \"Durward Auer\"\n    email: \"Chase.Predovic16@gmail.com\"\n    url: \"https://expert-daughter.name/\"\n  }\n}"
+  }
+  {
+    num: "18770"
+    title: "Resume"
+    description: "A personal resume with experience and skills."
+    shapeIndex: 3
+    mamlText: "{\n  name: \"Alfred Hoppe MD\"\n  title: \"Chief Response Technician\"\n  email: \"Kathryn_Walsh@yahoo.com\"\n  location: \"New Minnieberg, Bahamas\"\n  summary: \"dreamer, nerd, designer\"\n\n  skills: [\n    \"TypeScript\"\n    \"AWS\"\n    \"JavaScript\"\n    \"React\"\n  ]\n\n  experience: [\n    {\n      company: \"Nienow, Wolff and Schmeler\"\n      role: \"Central Response Agent\"\n      period: \"2026 - Present\"\n      highlights: [\n        \"Timor paens videlicet tactus derelinquo recusandae clementia sol.\"\n        \"Utrum culpo supra dolores.\"\n      ]\n    }\n\n    {\n      company: \"Huels, Fahey and Hansen\"\n      role: \"International Brand Coordinator\"\n      period: \"2026 - 2026\"\n      highlights: [\n        \"Ex audax nobis soleo et vis solutio.\"\n        \"Demum speciosus eveniet depereo deprimo angulus vomer accommodo cur.\"\n      ]\n    }\n  ]\n\n  education: {\n    degree: \"BA Mathematics\"\n    university: \"Rau - Langworth University\"\n    year: 2014\n  }\n}"
+  }
+  {
+    num: "18771"
+    title: "Notification Config"
+    description: "Multi-channel notification routing rules."
+    shapeIndex: 3
+    mamlText: "{\n  channels: {\n    email: {\n      enabled: true\n      provider: \"sendgrid\"\n      from: \"notifications@international-t-shirt.org\"\n    }\n\n    slack: {\n      enabled: false\n      webhook_url: \"https://hooks.slack.com/services/tzqxwJ28REUeI8INJvbv\"\n      default_channel: \"#deployments\"\n    }\n\n    sms: {\n      enabled: false\n      provider: \"twilio\"\n    }\n  }\n\n  # Routing rules\n  rules: [\n    {\n      event: \"deploy_success\"\n      channels: [\n        \"slack\"\n        \"email\"\n      ]\n      priority: \"low\"\n    }\n\n    {\n      event: \"deploy_failure\"\n      channels: [\n        \"slack\"\n        \"email\"\n        \"sms\"\n      ]\n      priority: \"critical\"\n    }\n\n    {\n      event: \"error_spike\"\n      channels: [\n        \"slack\"\n      ]\n      priority: \"high\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18772"
+    title: "Dashboard Layout"
+    description: "Dashboard widget layout configuration."
+    shapeIndex: 3
+    mamlText: "{\n  title: \"Bogan LLC Dashboard\"\n  refresh_interval: 300 # seconds\n  widgets: [\n    {\n      type: \"chart\"\n      title: \"Traffic\"\n      source: \"/api/metrics/revenue\"\n      chart_type: \"area\"\n      period: \"90d\"\n    }\n\n    {\n      type: \"stat\"\n      title: \"MRR\"\n      source: \"/api/stats/revenue\"\n      format: \"currency\"\n    }\n\n    {\n      type: \"table\"\n      title: \"Top Pages\"\n      source: \"/api/recent/signups\"\n      limit: 6\n    }\n  ]\n\n  theme: \"light\"\n}"
+  }
+  {
+    num: "18773"
+    title: "Playlist"
+    description: "A music playlist with tracks and metadata."
+    shapeIndex: 3
+    mamlText: "{\n  name: \"Gospel Favorites\"\n  curator: \"Vincenza Price-Keeling Jr.\"\n  public: true\n  tracks: [\n    {\n      title: \"Baby Baby\"\n      artist: \"Amy Kiehn\"\n      album: \"curis deripio\"\n      duration: \"5:48\"\n    }\n\n    {\n      title: \"Johnny B Goode\"\n      artist: \"Maria Abshire\"\n      album: \"utroque\"\n      duration: \"3:55\"\n    }\n\n    {\n      title: \"Hips don't lie\"\n      artist: \"Colt Witting\"\n      album: \"voluptatum civitas\"\n      duration: \"3:42\"\n    }\n\n    {\n      title: \"Nothin' on You\"\n      artist: \"Kendra Schoen II\"\n      album: \"vespillo adversus aut\"\n      duration: \"5:41\"\n    }\n\n    {\n      title: \"Ac-cent-tchu-ate the Positive\"\n      artist: \"Brenda Weber II\"\n      album: \"atavus\"\n      duration: \"5:12\"\n    }\n\n    {\n      title: \"Hotel California\"\n      artist: \"Fausto Terry\"\n      album: \"quod sub deripio\"\n      duration: \"4:04\"\n    }\n\n    {\n      title: \"Good Vibrations\"\n      artist: \"Nettie Shanahan PhD\"\n      album: \"porro tremo provident\"\n      duration: \"4:38\"\n    }\n  ]\n\n  total_duration: \"69min\"\n}"
+  }
+  {
+    num: "18774"
+    title: "Migration Plan"
+    description: "Database migration plan across environments."
+    shapeIndex: 3
+    mamlText: "{\n  schema_version: \"2.6.8\"\n  database: \"mysql\"\n\n  migrations: [\n    {\n      id: \"1796731825\"\n      name: \"create_comment_index\"\n      applied: true\n    }\n\n    {\n      id: \"1796818225\"\n      name: \"add_avatar_column\"\n      applied: true\n    }\n\n    {\n      id: \"1796904625\"\n      name: \"alter_createdAt_column\"\n      applied: true\n    }\n\n    {\n      id: \"1796991025\"\n      name: \"add_updatedAt_column\"\n      applied: false\n    }\n  ]\n\n  environments: {\n    dev: {\n      host: \"dev-db.fatherly-completion.name\"\n      port: 5432\n      ssl: false\n    }\n\n    staging: {\n      host: \"staging-db.lovely-rust.biz\"\n      port: 5432\n      ssl: true\n    }\n\n    prod: {\n      host: \"prod-db.ample-molasses.net\"\n      port: 5432\n      ssl: true\n    }\n  }\n}"
+  }
+  {
+    num: "18775"
+    title: "Recipe"
+    description: "A cooking recipe with ingredients and steps."
+    shapeIndex: 3
+    mamlText: "{\n  title: \"Bitter Cypriot Stew\"\n  servings: 6\n  prep_time: \"43 minutes\"\n  cook_time: \"28 minutes\"\n\n  # Ingredients\n  ingredients: [\n    \"1 tsp endive\"\n    \"4 pieces flat mushrooms\"\n    \"3 lbs edamame\"\n    \"1 lbs yeast\"\n  ]\n\n  # Instructions\n  steps: [\n    \"A succulent duck steak, encased in a fluffy korma crust, served with a side of ajwan seed mashed beetroot.\"\n    \"59-day aged ostrich steak, with choice of 2 sides.\"\n    \"Juicy emu, grilled to your liking and drizzled with a bold lemon grass sauce, served alongside roasted peppers.\"\n    \"Three spearmint with capers, leeks, red cabbage, butternut lettuce and tamarillo. With a side of baked papaw, and your choice of cavalo or feta.\"\n    \"A slow-roasted Bar-tailed Godwit with a tangy, tender exterior. Stuffed with watermelon and covered in bush tomato sauce. Sides with english spinach puree and wild squash.\"\n  ]\n\n  nutrition: {\n    calories: 587\n    protein: \"41g\"\n    carbs: \"86g\"\n    fat: \"37g\"\n  }\n}"
+  }
+  {
+    num: "18776"
+    title: "Playlist"
+    description: "A music playlist with tracks and metadata."
+    shapeIndex: 3
+    mamlText: "{\n  name: \"Opera Favorites\"\n  curator: \"Tianna Paucek\"\n  public: true\n  tracks: [\n    {\n      title: \"Lookin' Out My Back Door\"\n      artist: \"Donato Kris\"\n      album: \"virgo sublime\"\n      duration: \"4:24\"\n    }\n\n    {\n      title: \"You Are the Sunshine of My Life\"\n      artist: \"Santina Lowe\"\n      album: \"thorax debeo\"\n      duration: \"4:52\"\n    }\n\n    {\n      title: \"Makin' Whoopee\"\n      artist: \"Jeremy Auer\"\n      album: \"degenero\"\n      duration: \"2:40\"\n    }\n\n    {\n      title: \"(It's No) Sin\"\n      artist: \"Dr. Morris Rau\"\n      album: \"abduco uxor venustas\"\n      duration: \"2:10\"\n    }\n\n    {\n      title: \"In the Summertime\"\n      artist: \"Florence Quitzon\"\n      album: \"crux\"\n      duration: \"3:59\"\n    }\n\n    {\n      title: \"You Make Me Feel Like Dancing\"\n      artist: \"Laurence D'Amore\"\n      album: \"calculus\"\n      duration: \"3:04\"\n    }\n\n    {\n      title: \"Sleep Walk\"\n      artist: \"Emery Homenick V\"\n      album: \"tepidus aliqua adinventitias\"\n      duration: \"5:01\"\n    }\n  ]\n\n  total_duration: \"70min\"\n}"
+  }
+  {
+    num: "18777"
+    title: "Travel Itinerary"
+    description: "A multi-day travel plan."
+    shapeIndex: 3
+    mamlText: "{\n  trip: \"Lake Kaylee to South Britneyfurt\"\n  traveler: \"Marilyn Keebler\"\n  dates: {\n    departure: \"2027-02-03\"\n    return: \"2027-01-21\"\n  }\n\n  flights: [\n    {\n      flight: \"0058\"\n      from: \"PPT\"\n      to: \"DFW\"\n      departure: \"06:30\"\n      seat: \"6E\"\n    }\n\n    {\n      flight: \"0009\"\n      from: \"CAI\"\n      to: \"POM\"\n      departure: \"11:30\"\n      seat: \"1D\"\n    }\n  ]\n\n  hotel: {\n    name: \"Hahn - Price Hotel\"\n    address: \"78072 Melissa Key\"\n    check_in: \"16:00\"\n    check_out: \"12:00\"\n    confirmation: \"PJ7SBY8P\"\n  }\n}"
+  }
+  {
+    num: "18778"
+    title: "Playlist"
+    description: "A music playlist with tracks and metadata."
+    shapeIndex: 3
+    mamlText: "{\n  name: \"Trip Hop Vibes\"\n  curator: \"Jeanette Leannon\"\n  public: false\n  tracks: [\n    {\n      title: \"Runaround Sue\"\n      artist: \"Rosemary Weimann\"\n      album: \"correptius\"\n      duration: \"2:27\"\n    }\n\n    {\n      title: \"You make Me Wanna\"\n      artist: \"Mike Robel\"\n      album: \"crustulum\"\n      duration: \"5:11\"\n    }\n\n    {\n      title: \"Jailhouse Rock\"\n      artist: \"Millie VonRueden\"\n      album: \"aptus vinitor sulum\"\n      duration: \"5:06\"\n    }\n\n    {\n      title: \"Besame Mucho\"\n      artist: \"Christelle Collier\"\n      album: \"amplus\"\n      duration: \"2:57\"\n    }\n  ]\n\n  total_duration: \"70min\"\n}"
+  }
+  {
+    num: "18779"
+    title: "Travel Itinerary"
+    description: "A multi-day travel plan."
+    shapeIndex: 3
+    mamlText: "{\n  trip: \"West Weldon to Barnstable Town\"\n  traveler: \"Kaitlin Hessel MD\"\n  dates: {\n    departure: \"2027-01-31\"\n    return: \"2027-01-06\"\n  }\n\n  flights: [\n    {\n      flight: \"0008\"\n      from: \"PEK\"\n      to: \"DUB\"\n      departure: \"09:15\"\n      seat: \"16A\"\n    }\n\n    {\n      flight: \"0552\"\n      from: \"BRU\"\n      to: \"JFK\"\n      departure: \"16:20\"\n      seat: \"23B\"\n    }\n  ]\n\n  hotel: {\n    name: \"Harris - Fadel Hotel\"\n    address: \"709 N Franklin Street\"\n    check_in: \"15:00\"\n    check_out: \"10:00\"\n    confirmation: \"RLSZFZKM\"\n  }\n}"
+  }
+  {
+    num: "18780"
+    title: "Test Suite"
+    description: "Test runner configuration with coverage settings."
+    shapeIndex: 3
+    mamlText: "{\n  runner: \"vitest\"\n  root: \"./tests\"\n  include: [\n    \"**/*.test.ts\"\n    \"**/*.spec.ts\"\n  ]\n  exclude: [\n    \"node_modules\"\n    \"dist\"\n    \"**/*.e2e.ts\"\n  ]\n\n  # Coverage\n  coverage: {\n    enabled: true\n    provider: \"istanbul\"\n    thresholds: {\n      lines: 71\n      branches: 89\n      functions: 84\n    }\n    reporter: [\n      \"text\"\n      \"lcov\"\n      \"html\"\n    ]\n  }\n  globals: false\n  timeout: 7102 # ms\n}"
+  }
+  {
+    num: "18781"
+    title: "Error Messages"
+    description: "Application error messages with codes and descriptions."
+    shapeIndex: 4
+    mamlText: "# Error message catalog\n{\n  locale: \"en\"\n  errors: {\n    # Authentication errors\n    AUTH_FAILED: {\n      code: 401\n      message: \"Authentication failed\"\n      detail: \"\"\"\nYour credentials are invalid or expired.\nPlease sign in again or reset your password.\n\"\"\"\n    }\n\n    FORBIDDEN: {\n      code: 403\n      message: \"Access denied\"\n      detail: \"\"\"\nYou do not have permission to access this resource.\nContact your administrator if you believe this is an error.\n\"\"\"\n    }\n\n    NOT_FOUND: {\n      code: 404\n      message: \"Resource not found\"\n      detail: \"\"\"\nThe requested resource does not exist or has been removed.\nCheck the URL and try again.\n\"\"\"\n    }\n\n    # Rate limiting\n    RATE_LIMITED: {\n      code: 429\n      message: \"Too many requests\"\n      detail: \"\"\"\nYou have exceeded the rate limit.\nPlease wait before making another request.\n\"\"\"\n    }\n\n    INTERNAL: {\n      code: 500\n      message: \"Internal server error\"\n      detail: \"\"\"\nAn unexpected error occurred.\nOur team has been notified and is investigating.\n\"\"\"\n    }\n  }\n}"
+  }
+  {
+    num: "18782"
+    title: "Git Hooks"
+    description: "Git hook scripts for pre-commit and pre-push."
+    shapeIndex: 4
+    mamlText: "# Git hooks configuration\n{\n  # Runs before each commit\n  pre-commit: \"\"\"\n#!/bin/sh\nset -e\n\n# Run linter\nnpx eslint --fix .\n\n# Run type check\nnpx tsc --noEmit\n\n# Stage fixed files\ngit add -u\n\"\"\"\n\n  # Runs before push to remote\n  pre-push: \"\"\"\n#!/bin/sh\nset -e\n\n# Run full test suite\nnpm test\n\n# Check for console.log\nif grep -rn \"console\\.log\" src/; then\n  echo \"Error: console.log found\"\n  exit 1\nfi\n\"\"\"\n\n  # Validate commit message format\n  commit-msg: \"\"\"\n#!/bin/sh\n# Enforce conventional commit format\nif ! head -1 \"$1\" | grep -qE \"^(feat|fix|docs|style|refactor|test|chore)(\\(.+\\))?: .+\"; then\n  echo \"Error: Invalid commit message format\"\n  echo \"Use: type(scope): description\"\n  exit 1\nfi\n\"\"\"\n}"
+  }
+  {
+    num: "18783"
+    title: "SQL Queries"
+    description: "Database queries stored as raw strings."
+    shapeIndex: 4
+    mamlText: "# Database query definitions\n{\n  name: \"user-reports\"\n  version: 4\n\n  queries: {\n    # Find all active users\n    find_active: \"\"\"\nSELECT u.id, u.name, u.email\nFROM users u\nWHERE u.active = true\n  AND u.created_at > '2024-01-01'\nORDER BY u.name\n\"\"\"\n\n    # Monthly aggregation\n    monthly_stats: \"\"\"\nSELECT\n  DATE_TRUNC('month', created_at) AS month,\n  COUNT(*) AS total,\n  SUM(amount) AS revenue\nFROM orders\nGROUP BY month\nORDER BY month DESC\n\"\"\"\n  }\n}"
+  }
+  {
+    num: "18784"
+    title: "Shell Scripts"
+    description: "Embedded shell scripts as raw strings."
+    shapeIndex: 4
+    mamlText: "# Automation scripts\n{\n  name: \"backup\"\n  shell: \"/usr/bin/env bash\"\n  # Initial setup script\n  setup: \"\"\"\n#!/bin/bash\nset -euo pipefail\n\necho \"Setting up environment...\"\nnpm install\nnpm run build\necho \"Done!\"\n\"\"\"\n\n  # Deployment script\n  deploy: \"\"\"\n#!/bin/bash\nset -euo pipefail\n\nVERSION=$(git describe --tags)\necho \"Deploying $VERSION\"\n\ndocker build -t app:$VERSION .\ndocker push app:$VERSION\nkubectl set image deployment/app app=app:$VERSION\n\necho \"Deployed $VERSION successfully\"\n\"\"\"\n\n  timeout: 218 # seconds\n  retry: 2\n}"
+  }
+  {
+    num: "18785"
+    title: "Changelog"
+    description: "Project changelog with raw string release notes."
+    shapeIndex: 4
+    mamlText: "# Cuckoo Changelog\n{\n  project: \"ostrich\"\n  releases: [\n    {\n      version: \"3.18.17\"\n      date: \"2026-11-30\"\n      notes: \"\"\"\nAdded:\n- quantify 1080p panel\n- back up multi-byte panel\n\nFixed:\n- input auxiliary sensor\n\"\"\"\n    }\n\n    {\n      version: \"1.5.8\"\n      date: \"2026-10-14\"\n      notes: \"\"\"\nChanged:\n- parse mobile capacitor\n\nRemoved:\n- synthesize haptic circuit\n\"\"\"\n    }\n\n    {\n      version: \"5.0.17\"\n      date: \"2026-11-17\"\n      notes: \"\"\"\nInitial release:\n- back up bluetooth sensor\n- index solid state circuit\n- calculate auxiliary hard drive\n\"\"\"\n    }\n  ]\n}"
+  }
+  {
+    num: "18786"
+    title: "Config with Comments"
+    description: "Heavily documented configuration file."
+    shapeIndex: 4
+    mamlText: "# Application Configuration File\n# Generated by MAML examples\n{\n  # Application metadata\n  # These values are shown in the UI\n  app: {\n    # The display name shown in the UI\n    name: \"Jast - Hagenes\"\n    version: \"7.17.14\" # semver\n    # Brief description for the about page\n    description: \"Expanded local knowledge base\"\n  }\n\n  # Server configuration\n  server: {\n    host: \"0.0.0.0\" # bind to all interfaces\n    port: 5800 # default: 8080\n    # Number of worker processes\n    workers: 14 # set to 0 for auto\n  }\n\n  # Logging settings\n  logging: {\n    # Valid levels: debug, info, warn, error\n    level: \"warn\"\n    format: \"json\" # json recommended for production\n    output: \"stdout\" # file path or stdout\n  }\n}"
+  }
+  {
+    num: "18787"
+    title: "Shell Scripts"
+    description: "Embedded shell scripts as raw strings."
+    shapeIndex: 4
+    mamlText: "# Automation scripts\n{\n  name: \"setup\"\n  shell: \"/usr/bin/env bash\"\n  # Initial setup script\n  setup: \"\"\"\n#!/bin/bash\nset -euo pipefail\n\necho \"Setting up environment...\"\nnpm install\nnpm run build\necho \"Done!\"\n\"\"\"\n\n  # Deployment script\n  deploy: \"\"\"\n#!/bin/bash\nset -euo pipefail\n\nVERSION=$(git describe --tags)\necho \"Deploying $VERSION\"\n\ndocker build -t app:$VERSION .\ndocker push app:$VERSION\nkubectl set image deployment/app app=app:$VERSION\n\necho \"Deployed $VERSION successfully\"\n\"\"\"\n\n  timeout: 79 # seconds\n  retry: 4\n}"
+  }
+  {
+    num: "18788"
+    title: "Shell Scripts"
+    description: "Embedded shell scripts as raw strings."
+    shapeIndex: 4
+    mamlText: "# Automation scripts\n{\n  name: \"deploy\"\n  shell: \"/usr/bin/env bash\"\n  # Initial setup script\n  setup: \"\"\"\n#!/bin/bash\nset -euo pipefail\n\necho \"Setting up environment...\"\nnpm install\nnpm run build\necho \"Done!\"\n\"\"\"\n\n  # Deployment script\n  deploy: \"\"\"\n#!/bin/bash\nset -euo pipefail\n\nVERSION=$(git describe --tags)\necho \"Deploying $VERSION\"\n\ndocker build -t app:$VERSION .\ndocker push app:$VERSION\nkubectl set image deployment/app app=app:$VERSION\n\necho \"Deployed $VERSION successfully\"\n\"\"\"\n\n  timeout: 239 # seconds\n  retry: 4\n}"
+  }
+  {
+    num: "18789"
+    title: "HTML Templates"
+    description: "Email HTML templates with raw string content."
+    shapeIndex: 4
+    mamlText: "# Email template configuration\n{\n  from: \"noreply@warped-monasticism.org\"\n  subject: \"Concido taceo vehemens.\"\n  # HTML email body\n  template: \"\"\"\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>Welcome</title>\n</head>\n<body>\n  <h1>Hello, {{name}}!</h1>\n  <p>Universe theologus valens damno. Cubo teres volup caute. Tollo sol decor amicitia.</p>\n  <a href=\"{{url}}\">Get Started</a>\n</body>\n</html>\n\"\"\"\n\n  # Plain text fallback\n  plain_text: \"\"\"\nHello, {{name}}!\n\nTemplum quas aestivus spargo. Demoror artificiose ut nisi supplanto abbas virga. Adopto tendo voluntarius velociter volo deduco.\n\nVisit: {{url}}\n\"\"\"\n}"
+  }
+  {
+    num: "18790"
+    title: "Config with Comments"
+    description: "Heavily documented configuration file."
+    shapeIndex: 4
+    mamlText: "# Application Configuration File\n# Generated by MAML examples\n{\n  # Application metadata\n  # These values are shown in the UI\n  app: {\n    # The display name shown in the UI\n    name: \"Abernathy, Fahey and Waelchi\"\n    version: \"8.0.10\" # semver\n    # Brief description for the about page\n    description: \"Robust local instruction set\"\n  }\n\n  # Server configuration\n  server: {\n    host: \"0.0.0.0\" # bind to all interfaces\n    port: 6732 # default: 8080\n    # Number of worker processes\n    workers: 14 # set to 0 for auto\n  }\n\n  # Logging settings\n  logging: {\n    # Valid levels: debug, info, warn, error\n    level: \"error\"\n    format: \"text\" # json recommended for production\n    output: \"stdout\" # file path or stdout\n  }\n}"
+  }
+  {
+    num: "18791"
+    title: "Nginx Snippet"
+    description: "Nginx server block as raw string configuration."
+    shapeIndex: 4
+    mamlText: "# Nginx configuration\n{\n  name: \"shallow-step-mother.info\"\n  # Server block\n  config: \"\"\"\nserver {\n    listen 443 ssl http2;\n    server_name unsightly-effector.org;\n\n    ssl_certificate /etc/ssl/certs/cert.pem;\n    ssl_certificate_key /etc/ssl/private/key.pem;\n\n    location / {\n        proxy_pass http://localhost:7145;\n        proxy_set_header Host $host;\n        proxy_set_header X-Real-IP $remote_addr;\n    }\n\n    location /static/ {\n        root /var/www/html;\n        expires 30d;\n    }\n}\n\"\"\"\n\n  enabled: true\n  reload_command: \"nginx -t && systemctl reload nginx\"\n}"
+  }
+  {
+    num: "18792"
+    title: "Quoted Keys"
+    description: "Configuration using special characters in keys."
+    shapeIndex: 4
+    mamlText: "# HTTP Headers\n{\n  Content-Type: \"application/xml\"\n  X-Request-ID: \"589bcc90-c3fc-4748-9e22-5b1894e44f8a\"\n  Accept-Language: \"en-US\"\n  Cache-Control: \"no-cache\"\n  X-Powered-By: \"Hono\"\n\n  # Keys with spaces get quoted\n  \"headers with spaces\": {\n    \"custom header\": \"dens\"\n    \"another one\": \"arbitro\"\n  }\n}"
+  }
+  {
+    num: "18793"
+    title: "Shell Scripts"
+    description: "Embedded shell scripts as raw strings."
+    shapeIndex: 4
+    mamlText: "# Automation scripts\n{\n  name: \"backup\"\n  shell: \"/bin/sh\"\n  # Initial setup script\n  setup: \"\"\"\n#!/bin/bash\nset -euo pipefail\n\necho \"Setting up environment...\"\nnpm install\nnpm run build\necho \"Done!\"\n\"\"\"\n\n  # Deployment script\n  deploy: \"\"\"\n#!/bin/bash\nset -euo pipefail\n\nVERSION=$(git describe --tags)\necho \"Deploying $VERSION\"\n\ndocker build -t app:$VERSION .\ndocker push app:$VERSION\nkubectl set image deployment/app app=app:$VERSION\n\necho \"Deployed $VERSION successfully\"\n\"\"\"\n\n  timeout: 159 # seconds\n  retry: 4\n}"
+  }
+  {
+    num: "18794"
+    title: "Config with Comments"
+    description: "Heavily documented configuration file."
+    shapeIndex: 4
+    mamlText: "# Application Configuration File\n# Generated by MAML examples\n{\n  # Application metadata\n  # These values are shown in the UI\n  app: {\n    # The display name shown in the UI\n    name: \"Collier Group\"\n    version: \"5.10.20\" # semver\n    # Brief description for the about page\n    description: \"Organic client-server architecture\"\n  }\n\n  # Server configuration\n  server: {\n    host: \"0.0.0.0\" # bind to all interfaces\n    port: 4501 # default: 8080\n    # Number of worker processes\n    workers: 4 # set to 0 for auto\n  }\n\n  # Logging settings\n  logging: {\n    # Valid levels: debug, info, warn, error\n    level: \"warn\"\n    format: \"json\" # json recommended for production\n    output: \"/var/log/app.log\" # file path or stdout\n  }\n}"
+  }
+  {
+    num: "18795"
+    title: "Config with Comments"
+    description: "Heavily documented configuration file."
+    shapeIndex: 4
+    mamlText: "# Application Configuration File\n# Generated by MAML examples\n{\n  # Application metadata\n  # These values are shown in the UI\n  app: {\n    # The display name shown in the UI\n    name: \"Klein, Quigley-Brown and Klein\"\n    version: \"3.1.12\" # semver\n    # Brief description for the about page\n    description: \"User-centric mission-critical service-desk\"\n  }\n\n  # Server configuration\n  server: {\n    host: \"0.0.0.0\" # bind to all interfaces\n    port: 6609 # default: 8080\n    # Number of worker processes\n    workers: 4 # set to 0 for auto\n  }\n\n  # Logging settings\n  logging: {\n    # Valid levels: debug, info, warn, error\n    level: \"warn\"\n    format: \"json\" # json recommended for production\n    output: \"stdout\" # file path or stdout\n  }\n}"
+  }
+  {
+    num: "18796"
+    title: "Git Hooks"
+    description: "Git hook scripts for pre-commit and pre-push."
+    shapeIndex: 4
+    mamlText: "# Git hooks configuration\n{\n  # Runs before each commit\n  pre-commit: \"\"\"\n#!/bin/sh\nset -e\n\n# Run linter\nnpx eslint --fix .\n\n# Run type check\nnpx tsc --noEmit\n\n# Stage fixed files\ngit add -u\n\"\"\"\n\n  # Runs before push to remote\n  pre-push: \"\"\"\n#!/bin/sh\nset -e\n\n# Run full test suite\nnpm test\n\n# Check for console.log\nif grep -rn \"console\\.log\" src/; then\n  echo \"Error: console.log found\"\n  exit 1\nfi\n\"\"\"\n\n  # Validate commit message format\n  commit-msg: \"\"\"\n#!/bin/sh\n# Enforce conventional commit format\nif ! head -1 \"$1\" | grep -qE \"^(feat|fix|docs|style|refactor|test|chore)(\\(.+\\))?: .+\"; then\n  echo \"Error: Invalid commit message format\"\n  echo \"Use: type(scope): description\"\n  exit 1\nfi\n\"\"\"\n}"
+  }
+  {
+    num: "18797"
+    title: "Git Hooks"
+    description: "Git hook scripts for pre-commit and pre-push."
+    shapeIndex: 4
+    mamlText: "# Git hooks configuration\n{\n  # Runs before each commit\n  pre-commit: \"\"\"\n#!/bin/sh\nset -e\n\n# Run linter\nnpx eslint --fix .\n\n# Run type check\nnpx tsc --noEmit\n\n# Stage fixed files\ngit add -u\n\"\"\"\n\n  # Runs before push to remote\n  pre-push: \"\"\"\n#!/bin/sh\nset -e\n\n# Run full test suite\nnpm test\n\n# Check for console.log\nif grep -rn \"console\\.log\" src/; then\n  echo \"Error: console.log found\"\n  exit 1\nfi\n\"\"\"\n\n  # Validate commit message format\n  commit-msg: \"\"\"\n#!/bin/sh\n# Enforce conventional commit format\nif ! head -1 \"$1\" | grep -qE \"^(feat|fix|docs|style|refactor|test|chore)(\\(.+\\))?: .+\"; then\n  echo \"Error: Invalid commit message format\"\n  echo \"Use: type(scope): description\"\n  exit 1\nfi\n\"\"\"\n}"
+  }
+  {
+    num: "18798"
+    title: "Log Entries"
+    description: "Application log samples with raw multiline content."
+    shapeIndex: 4
+    mamlText: "{\n  application: \"architectures\"\n  log_format: \"structured\"\n  # Example stack trace\n  sample_error: \"\"\"\nError: You can't reboot the bus without synthesizing the open-source COM bus!\n    at /home/user/those_plus.m3a:4\n    at /opt/bin/assist_thoughtfully.sh:465\n    at process.main (node:internal/main:1:1)\n\"\"\"\n\n  # Sample HTTP request\n  sample_request: \"\"\"\nPUT /api/management HTTP/1.1\nHost: inferior-ectoderm.name\nUser-Agent: FakerBot/3.14.19\nAccept: application/json\n\"\"\"\n  retention_days: 43\n}"
+  }
+  {
+    num: "18799"
+    title: "Regex Patterns"
+    description: "Named regex patterns for validation."
+    shapeIndex: 4
+    mamlText: "# Validation regex patterns\n{\n  email: \"\"\"\n^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$\n\"\"\" # RFC 5322 simplified\n  phone: \"\"\"\n^\\+?[1-9]\\d{1,14}$\n\"\"\" # E.164 format\n  uuid: \"\"\"\n^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$\n\"\"\"\n  slug: \"\"\"\n^[a-z0-9]+(?:-[a-z0-9]+)*$\n\"\"\"\n\n  # Semantic versioning\n  semver: \"\"\"\n^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-((?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\\.(?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?$\n\"\"\"\n  ipv4: \"\"\"\n^((25[0-5]|(2[0-4]|1\\d|[1-9]|)\\d)\\.?\\b){4}$\n\"\"\"\n  hex_color: \"\"\"\n^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$\n\"\"\"\n\n  # URL patterns\n  url: \"\"\"\n^https?://[^\\s/$.?#].[^\\s]*$\n\"\"\"\n}"
+  }
+  {
+    num: "18800"
+    title: "Config with Comments"
+    description: "Heavily documented configuration file."
+    shapeIndex: 4
+    mamlText: "# Application Configuration File\n# Generated by MAML examples\n{\n  # Application metadata\n  # These values are shown in the UI\n  app: {\n    # The display name shown in the UI\n    name: \"Bogisich Inc\"\n    version: \"6.15.9\" # semver\n    # Brief description for the about page\n    description: \"Universal eco-centric circuit\"\n  }\n\n  # Server configuration\n  server: {\n    host: \"0.0.0.0\" # bind to all interfaces\n    port: 3508 # default: 8080\n    # Number of worker processes\n    workers: 6 # set to 0 for auto\n  }\n\n  # Logging settings\n  logging: {\n    # Valid levels: debug, info, warn, error\n    level: \"error\"\n    format: \"text\" # json recommended for production\n    output: \"/var/log/app.log\" # file path or stdout\n  }\n}"
+  }
 ]
